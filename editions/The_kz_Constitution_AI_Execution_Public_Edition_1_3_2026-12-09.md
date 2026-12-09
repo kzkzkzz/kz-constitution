@@ -1,6 +1,6 @@
 # The kz Constitution
 
-**AI 执行合订本｜公开版第一版修订 1.2｜2026-12-09｜Journal Selection v0.2.2**
+**AI 执行合订本｜公开版第一版修订 1.3｜2026-12-09｜DCGI v0.4；Journal Selection Constitution v0.2.1 / Execution v0.2.3**
 
 ## 组织说明
 
@@ -16,7 +16,7 @@ DCGI 判断数学与事实是否成立；v5 决定已取得资格的判断怎样
 
 完整的 DCGI 与 v5 理由档案见人类阅读合订本及公开源文件。本执行合订本不替代它们。私人的期刊经历画像、具名编辑事件和历史源包不随本版分发。使用者有相关记录时另行提供；未提供的事实保持未知。
 
-S2 原执行文件保留其历史 Draft v0.3 标记；该底本的采纳记录属于 2026-10-20 的原工作版本。本公开版的整理状态见 RELEASE_1_2_2026-12-09.md。保留历史标记不产生新规则，也不扩大文件的权限。A1 是原有执行澄清。
+S2 原执行文件保留其历史 Draft v0.3 标记；该底本的采纳记录属于 2026-10-20 的原工作版本。本公开版的整理状态见 RELEASE_1_3_2026-12-09.md。保留历史标记不产生新规则，也不扩大文件的权限。A1 是原有执行澄清。
 
 来源文件、字节数及校验值见 SOURCE_MAP.json 与 AI_SOURCE_BLOCKS.json。公开整理不构成对数学结论、文献优先性或现实编辑情况的重新认证。
 
@@ -384,12 +384,12 @@ Every journal recommendation must present evidence, uncertainties, one primary c
 
 ### J2｜期刊选择执行协议
 
-来源：`sources/Journal_Selection/Journal_Selection_Execution_v0_2_2.md`。
+来源：`sources/Journal_Selection/Journal_Selection_Execution_v0_2_3_PUBLIC.md`。
 
-<!-- KZ-SOURCE-BEGIN J2 bytes=7635 sha256=1341494753dd0d3f86e5f75a0c6793397bc0a98ddcb33d87128f31572cd142d0 -->
+<!-- KZ-SOURCE-BEGIN J2 bytes=10670 sha256=6c9293ddb232e993e4453a3a681ca91a61ca7337cc9ca331f70a420b670d8d2e -->
 # Journal-Selection Execution Protocol
 
-**Public derivative of adopted execution v0.2.2 (28 October 2026), under unchanged public Journal-Selection Constitution derived from v0.2.1.**
+**Public execution v0.2.3 — adopted 10 November 2026; based on execution v0.2.2 (28 October 2026), under the unchanged public Journal-Selection Constitution derived from v0.2.1.**
 
 ## Required inputs
 
@@ -399,24 +399,34 @@ A specific manuscript and version/date; its principal results and proof dependen
 
 1. **Freeze the mathematical passport.** In 3–5 sentences state: the ambient class and question, the two or three irreducible contributions, what is imported from prior work, and the primary area in which the results matter. Record any unresolved proof or attribution issue as a gate, not an editorial preference.
 2. **Choose the primary readership.** Decide whether the strongest result is predominantly group-theoretic, dynamical, groupoid-theoretic, algebraic, or genuinely cross-disciplinary. For each plausible readership ask what result—not merely what terminology—its specialists would value.
+
+   **Three-axis research-program test.** Evaluate separately: **(O) object fit**, whether the journal publishes work on the same mathematical objects; **(M) methodological fit**, whether its published research employs comparable structural techniques and mathematical viewpoints; and **(P) problem fit**, whether its research community recognizes the questions, invariants, and structural relationships addressed by the manuscript. For framework-building work, weigh M and P more heavily than O. Strong O alone cannot establish strong overall research-program compatibility. Ground each assessment in specific works or mark it **Unknown**.
 3. **Build a longlist.** Find approximately 5–8 plausible journals based on actual papers and current scopes. Apply author exclusions and objective submission constraints before any ranking.
 4. **Identify the gateway.** Confirm the current editor roster; name the most relevant editor and their expertise; check whether the author chooses a handling editor, merely recommends one, or sends directly to one editor; identify the role of Editors-in-Chief where disclosed. If unverified, mark the route *unknown*. Alongside the formal route, record whether any directly documented previous decision concerned the same manuscript type or contribution. Distinguish a journal’s published editorial structure from editorial behavior observed in one case.
 5. **Verify publication precedents.** Inspect recent 3–5 years, seeking at least two meaningful subject or technique precedents and, for long work, at least one substantial-length precedent if available. Record publication year, mathematical question, and approximate length. Do not equate a long paper being published once with fast handling or an acceptance promise.
+
+   **Intellectual-lineage screening.** In addition to the ordinary 3–5 year publication sample, trace relevant earlier foundational papers and comparable work by independent research groups. Classify precedents as (a) applications of established frameworks, (b) substantial extensions of existing frameworks, or (c) new general structural frameworks. A paper about the same group or action is not automatically a meaningful methodological precedent. An advisor’s publication record may indicate intellectual lineage or an existing readership, but cannot alone establish journal suitability or prove editorial bias.
    **Pre-submission editorial-gateway test.** Before ranking a journal, evaluate separately (1) its stated readership and significance requirements, (2) the editors or editorial bodies that can reject a submission before specialist review, and (3) its demonstrated treatment of comparable contributions and manuscript lengths.
 
    For each finalist, formulate the strongest short desk-rejection rationale supported by the journal's actual policies or documented editorial history, and test whether the available evidence answers it.
 
    A relevant subject editor does not establish journal-wide suitability. A specialist journal title does not establish that the initial screening will be conducted by a specialist in the manuscript's subject. Publication of a long article establishes length precedent, but does not remove significance-to-length objections.
 
+   **Referee-community viability.** Assess whether the verified or plausible editorial route could reach independent readers competent in both the main question and its structural methods. Identify two or three plausible independent referees when feasible, without assuming assignment, asking for preferential treatment, or creating a mandatory numerical threshold. Distinguish the screening editor, a relevant board member, a prospective referee, and a confirmed reviewer. If the route or available referee pool cannot be established, record **Unknown** rather than inventing it.
+
 6. **Check policy and friction.** Verify length restrictions, formatting requirements for initial submission, AI disclosure, fees, open-access model, handling method, originality restrictions, and any prior-paper dependency concerns. Do not confuse initial-submission rules with post-acceptance formatting.
 7. **Perform the editorial stress test.** Read only title, abstract, introduction, and main theorem statements. Ask what a qualified editor can identify in five minutes: question, novelty beyond known mechanisms, independent mathematical result, relationship to literature, and why the manuscript has its length. Make only justified textual corrections. For a manuscript in a series, check whether the independent contribution of the submitted paper can be identified without importing the sequel as an unproved prerequisite or treating the sequel’s mere existence as a reason to deny the first paper’s contribution. Record actual mathematical dependencies separately.
 8. **Compare without fabricated numbers.** For each finalist record **Strong / Adequate / Weak / Unknown** for (i) mathematical readership, (ii) identifiable editor and gateway, (iii) actual precedents including length, (iv) expected significance fit, (v) speed evidence, (vi) cost and policies, and (vii) dependency on companion papers. Facts and guesses must occupy separate fields. Also rate **(viii) documented, evidence-weighted editorial reception and assessment quality** and **(ix) documented process timeliness and communication quality**, using the same four labels with dates, source type, sample size, and uncertainty. Do not fabricate acceptance probabilities or typical handling times. **Calibrate the level of inference:** one submission may justify a negative or positive *case-specific* experience, but normally leaves a stable *journal-wide* (viii)/(ix) characterization **Unknown** without independent corroboration. A clear author exclusion remains controlling and does not require a negative journal-wide score.
+   **Additional compatibility record (v0.2.3 public / v0.2.4 private).** For each finalist report O, M, and P separately using **Strong / Adequate / Weak / Unknown**, with cited precedents and a one-sentence explanation. For a framework-building manuscript, a Strong overall fit requires credible evidence for methodological and problem compatibility; do not promote a journal solely because it publishes familiar examples. Keep this assessment separate from evidence about the journal's actual editorial decisions.
+
 9. **Decide and stop.** Select one primary journal and one or two reserves. Tie-break: credible editor/readership fit > actual publication precedent > a modest prestige difference; when these are comparable, favor better evidenced timeliness, lower friction, and reasonable costs. Give a 1-page rationale and document what remains unknown. The author approves the choice. When other considerations are comparable, prefer a credible and demonstrably receptive editorial route over a marginal prestige gain. A negative personal record or confirmed delay can justify downranking without a universal claim about the journal. Apply explicit exclusions before ranking.
 10. **Submit and retain a decision log.** Send to one journal only, use the correct route, make AI/originality statements accurate, and archive submitted file hash/date/editor and the exact decision letter. Set an author-approved status-inquiry checkpoint appropriate to that venue. If rejected, classify the actual objection before changing the text. In the decision log distinguish the decision itself, exact quotations, manuscript version, whether external review was confirmed, issue type, mathematical usefulness of feedback, process duration, subsequent corrections, and the author’s separate evaluation. A useful specific correction does not by itself validate the overall editorial rationale.
 
+   **Observed editorial stage.** Log the highest *documented* stage separately: preliminary screening; search for potential referees; confirmed invitation; accepted assignment; report received; or final decision. An editor searching for referees establishes neither that referees have accepted nor that the results have been validated. Keep reported procedural facts, actual letters, author interpretation, and hypotheses about disciplinary or social gatekeeping in separate fields.
+
 ## Output contract for every recommendation
 
-Provide: (a) manuscript identity and irreducible results; (b) 2–4 journal candidates with evidence; (c) editor who likely handles initial screening, with *verification status*; (d) one primary and reserve order; (e) verified policy/length/AI issues; (f) principal uncertainty; (g) the exact next action. Add one sentence reporting evidence-weighted historical editorial reception for each finalist, or explicitly mark it **Unknown**. Do not output acceptance probabilities unless they are supported by comparative journal data.
+Provide: (a) manuscript identity and irreducible results; (b) 2–4 journal candidates with evidence; (c) editor who likely handles initial screening, with *verification status*; (d) one primary and reserve order; (e) verified policy/length/AI issues; (f) principal uncertainty; (g) the exact next action. Add one sentence reporting evidence-weighted historical editorial reception for each finalist, or explicitly mark it **Unknown**. Do not output acceptance probabilities unless they are supported by comparative journal data. Report object, methodological, and problem fit separately and state whether an independently competent referee community is identifiable or **Unknown**.
 
 ## Stop rule for research into journals
 

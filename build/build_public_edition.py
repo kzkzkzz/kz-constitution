@@ -17,29 +17,30 @@ from pypdf import PdfReader
 ROOT = Path(__file__).resolve().parents[1]
 WORK = ROOT / '.build'
 OUT = ROOT / 'editions'
-EDITION = '公开版第一版修订 1.1'
-DATE = '2026-10-28'
-PDF_NAME = 'The_kz_Constitution_Public_Edition_1_1_2026-10-28.pdf'
-AI_NAME = 'The_kz_Constitution_AI_Execution_Public_Edition_1_1_2026-10-28.md'
+EDITION = '公开版第一版修订 1.3'
+DATE = '2026-12-09'
+PDF_NAME = 'The_kz_Constitution_Public_Edition_1_3_2026-12-09.pdf'
+AI_NAME = 'The_kz_Constitution_AI_Execution_Public_Edition_1_3_2026-12-09.md'
 
 SOURCES = [
     ('D1', 'DCGI 理由档案', 'sources/DCGI/DCGI_v0.3.tex', 'tex'),
-    ('D2', 'DCGI 当前执行文本', 'sources/DCGI/DCGI_v0.3_execution.txt', 'txt'),
+    ('D2', 'DCGI 当前执行文本', 'sources/DCGI/DCGI_v0.4_execution.txt', 'txt'),
+    ('D3', 'DCGI 2026 年 12 月方法论增补', 'sources/DCGI/DCGI_Amendments_2026-12-07_2026-12-09.md', 'md'),
     ('V1', '数学论文 v5 审查法', 'sources/v5/Mathematical_Paper_v5_Audit_Method.tex', 'tex'),
     ('V2', 'v5 当前执行文本', 'sources/v5/v5_execution.txt', 'txt'),
     ('V3', '作者风格配置', 'sources/v5/v5_author_style_profile.txt', 'txt'),
     ('V4', 'AF-by-discrete 项目配置', 'sources/v5/v5_AF_by_discrete_project_profile.txt', 'txt'),
     ('V5', '单篇论文冻结清单模板', 'sources/v5/v5_freeze_manifest_template.txt', 'txt'),
     ('J1', '期刊选择宪法', 'sources/Journal_Selection/Journal_Selection_Constitution_v0_2_1.md', 'md'),
-    ('J2', '期刊选择执行协议', 'sources/Journal_Selection/Journal_Selection_Execution_v0_2_2.md', 'md'),
+    ('J2', '期刊选择执行协议', 'sources/Journal_Selection/Journal_Selection_Execution_v0_2_3_PUBLIC.md', 'md'),
     ('S1', '论文压力测试宪法', 'sources/Stress_Test/Adversarial_Paper_Stress_Test_Constitution_v0_3.md', 'md'),
     ('S2', '论文压力测试执行协议', 'sources/Stress_Test/Adversarial_Paper_Stress_Test_Execution_v0_3.md', 'md'),
     ('A1', '执行澄清与首次阅读简报', 'sources/Compilation/A1_Execution_Clarifications_Conversation_2026-10-20.md', 'md'),
 ]
 
 GROUPS = [
-    ('第一编｜DCGI · 闭依开生法', ['D1', 'D2'],
-     '理由档案保留思想前史、数学判例与规则资格。实际协作采用当前独立执行文本。档案中保留的历史执行说明不替代 D2。'),
+    ('第一编｜DCGI · 闭依开生法', ['D1', 'D2', 'D3'],
+     '理由档案保留思想前史、数学判例与规则资格。实际协作采用当前独立执行文本。档案中保留的历史执行说明不替代 D2。D3 记录两次已采纳的增补及其形成理由。'),
     ('第二编｜v5 · 文本、配置与冻结', ['V1', 'V2', 'V3', 'V4', 'V5'],
      'v5 接收已经取得资格的数学与事实判断，决定这些判断怎样进入论文。作者风格、项目配置和单篇冻结模板各有自己的适用范围。'),
     ('第三编｜期刊选择', ['J1', 'J2'],
@@ -62,7 +63,7 @@ def write_ai(records):
     by_id = {r['id']: r for r in records}
     text = '''# The kz Constitution
 
-**AI 执行合订本｜公开版第一版修订 1.1｜2026-10-28｜Journal Selection v0.2.2**
+**AI 执行合订本｜公开版第一版修订 1.3｜2026-12-09｜DCGI v0.4；Journal Selection Constitution v0.2.1 / Execution v0.2.3**
 
 ## 组织说明
 
@@ -78,7 +79,7 @@ DCGI 判断数学与事实是否成立；v5 决定已取得资格的判断怎样
 
 完整的 DCGI 与 v5 理由档案见人类阅读合订本及公开源文件。本执行合订本不替代它们。私人的期刊经历画像、具名编辑事件和历史源包不随本版分发。使用者有相关记录时另行提供；未提供的事实保持未知。
 
-S2 原执行文件保留其历史 Draft v0.3 标记；该底本的采纳记录属于 2026-10-20 的原工作版本。本公开版的整理状态见 RELEASE.md。保留历史标记不产生新规则，也不扩大文件的权限。A1 是原有执行澄清。
+S2 原执行文件保留其历史 Draft v0.3 标记；该底本的采纳记录属于 2026-10-20 的原工作版本。本公开版的整理状态见 RELEASE_1_3_2026-12-09.md。保留历史标记不产生新规则，也不扩大文件的权限。A1 是原有执行澄清。
 
 来源文件、字节数及校验值见 SOURCE_MAP.json 与 AI_SOURCE_BLOCKS.json。公开整理不构成对数学结论、文献优先性或现实编辑情况的重新认证。
 
@@ -105,7 +106,7 @@ S2 原执行文件保留其历史 Draft v0.3 标记；该底本的采纳记录�
     text += '\n---\n\n## 版本与完整性\n\n本文件由公开底本生成。修改底本后应重新生成合订本与校验清单；不在生成文件中维护另一份平行规则。公开版保留的方法论资格、作者选择与适用范围，以各底本的明确说明为准。\n'
     (OUT/AI_NAME).write_text(text,encoding='utf-8')
     (ROOT/'AI_SOURCE_BLOCKS.json').write_text(json.dumps(
-        {'edition':EDITION,'date':DATE,'说明':'本表记录 AI 合订本逐字收录的十个公开来源区块。','blocks':embedded},
+        {'edition':EDITION,'date':DATE,'说明':'本表记录 AI 合订本逐字收录的十一个公开来源区块。','blocks':embedded},
         ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     # 每个边界内的字节必须与对应底本相同。
     for r in embedded:
@@ -141,7 +142,7 @@ PREAMBLE = r'''\documentclass[UTF8,fontset=none,11pt]{ctexart}
 \definecolor{gold}{HTML}{A68452}
 \usepackage[unicode,colorlinks=true,linkcolor=ink,urlcolor=ink]{hyperref}
 \usepackage{bookmark}
-\hypersetup{pdfauthor={Zheng Kuang},pdftitle={The kz Constitution — 公开版第一版修订 1.1}}
+\hypersetup{pdfauthor={Zheng Kuang},pdftitle={The kz Constitution — 公开版第一版修订 1.3}}
 \ctexset{section={format=\Large\sffamily\bfseries\color{ink}},subsection={format=\large\sffamily\bfseries\color{ink}},subsubsection={format=\normalsize\sffamily\bfseries\color{ink}}}
 \setcounter{secnumdepth}{0}
 \setlength{\parindent}{0pt}
@@ -154,7 +155,7 @@ PREAMBLE = r'''\documentclass[UTF8,fontset=none,11pt]{ctexart}
 \providecommand{\pandocbounded}[1]{#1}
 \pagestyle{fancy}\fancyhf{}
 \fancyhead[L]{\small\sffamily\color{muted}The kz Constitution}
-\fancyhead[R]{\small\sffamily\color{muted}公开版修订 1.1}
+\fancyhead[R]{\small\sffamily\color{muted}公开版第一版修订 1.3}
 \fancyfoot[C]{\small\color{muted}\thepage}
 \renewcommand{\headrulewidth}{0.3pt}
 \clubpenalty=10000\widowpenalty=10000\raggedbottom
@@ -251,6 +252,11 @@ def build_source(entry):
             body=run(['pandoc',str(src),'-f','markdown','-t','latex','--wrap=none','--no-highlight'],folder,'pandoc.stdout')
         else:
             body=plain_body(src.read_text(encoding='utf-8'))
+        if ident=='D2':
+            heading='2026-12-07、2026-12-09 作者采纳的方法论增补（v0.4；原执行条款不变）'
+            body=body.replace(heading+r'\par',r'\clearpage\textbf{'+heading+r'}\par',1)
+        if ident=='D3':
+            pre=r'\setlength{\parskip}{0.28em}\linespread{1.05}\selectfont'+'\n'+pre
         pdf=write_latex_pdf(ident,pre+body,title=f'{ident}｜{title}')
     return ident,pdf
 
@@ -260,16 +266,16 @@ def cover_pdf():
 {\sffamily\color{muted}\large 研究方法与协作规则}\par
 \vspace{9mm}{\color{gold}\rule{25mm}{1.2pt}}\par\vspace{12mm}
 {\fontsize{32}{40}\selectfont\sffamily\bfseries\color{ink}The kz Constitution}\par
-\vspace{9mm}{\LARGE 公开版第一版修订 1.1}\par
-\vspace{5mm}{\large 以 R5.1 为底本 · 2026 年 10 月 28 日修订}\par
+\vspace{9mm}{\LARGE 公开版第一版修订 1.3}\par
+\vspace{5mm}{\large 继承 2026-11-10 公开版 1.2 · 2026 年 12 月 9 日}\par
 \vspace{15mm}{\large 匡正\quad Zheng Kuang}\par
 \vfill
 {\large\sffamily\bfseries\color{ink}语言与形成历史}\par
 作者的哲学与心理学输入使用中文，数学输入使用英文。本合订本保留各章形成时的语言与原有中英混用。目录、导读和版本说明使用中文。
 \medskip
-本书保留 DCGI 与 v5 的完整理由档案，以及期刊选择和论文压力测试的规范与执行文本。Journal Selection 宪法 v0.2.1 保持不变；执行协议补充 2026-10-28 的编辑初筛检验。私人经历记录与历史源包另存于原工作档案。本 PDF 不嵌入附件。
+本书保留 DCGI 与 v5 的完整理由档案，以及期刊选择和论文压力测试的规范与执行文本。DCGI 纳入 2026-12-07 与 2026-12-09 的方法论增补；期刊选择保留 2026-11-10 的公开执行协议 v0.2.3。私人经历记录与历史源包另存于原工作档案。本 PDF 不嵌入附件。
 \medskip
-底本各自保留内部页码；下页目录和 PDF 书签使用合订本的总页序号。版本及来源说明见公开仓库中的 \path{RELEASE.md} 与 \path{SOURCE_MAP.json}。
+底本各自保留内部页码；下页目录和 PDF 书签使用合订本的总页序号。版本及来源说明见公开仓库中的 \path{RELEASE_1_3_2026-12-09.md} 与 \path{SOURCE_MAP.json}。
 \vspace*{6mm}
 '''
     return write_latex_pdf('cover',body)
@@ -282,7 +288,7 @@ def divider_pdf(k,title,ids,note):
     for ident in ids:
         body+=r'\textbf{'+ident+r'}\quad '+esc(names[ident])+r'\par\smallskip'+'\n'
     if k==4:
-        body+=r'\vfill\small\color{muted}S2 保留原执行文件的历史 Draft v0.3 标记。该底本已在原工作版本于 2026-10-20 采纳；本公开版的整理状态见 RELEASE.md。具名案例登记簿不随本版分发。'+'\n'
+        body+=r'\vfill\small\color{muted}S2 保留原执行文件的历史 Draft v0.3 标记。该底本已在原工作版本于 2026-10-20 采纳；本公开版的整理状态见 \path{RELEASE_1_3_2026-12-09.md}。具名案例登记簿不随本版分发。'+'\n'
     return write_latex_pdf('part'+str(k),body)
 
 def toc_pdf(rows):
@@ -370,9 +376,9 @@ def build_volume(parts):
                         rect.x1=page.rect.width-60
                         page.insert_link({'kind':fitz.LINK_GOTO,'from':rect,
                                           'page':dest_page-1,'to':fitz.Point(0,0)})
-    writer.set_metadata({'title':'The kz Constitution — 公开版第一版修订 1.1',
+    writer.set_metadata({'title':'The kz Constitution — 公开版第一版修订 1.3',
                          'author':'Zheng Kuang',
-                         'subject':'DCGI、v5、期刊选择与论文压力测试；基于 R5.1，更新 Journal Selection v0.2.2',
+                         'subject':'DCGI、v5、期刊选择与论文压力测试；继承 2026-11-10 公开版 1.2；DCGI v0.4',
                          'keywords':'DCGI, 闭依开生法, v5, 数学论文, 期刊选择, 压力测试',
                          'creator':'XeLaTeX / Pandoc / PyMuPDF'})
     writer.set_pagemode('UseOutlines')
@@ -418,7 +424,7 @@ def main():
     parts=dict(build_source(entry) for entry in SOURCES)
     pages=build_volume(parts)
     write_manifests(records)
-    print(json.dumps({'公开版':EDITION,'页数':pages,'AI来源区块':10,'底本数量':len(records),'PDF':str(OUT/PDF_NAME),'AI合订本':str(OUT/AI_NAME),'中间目录':str(WORK)},ensure_ascii=False))
+    print(json.dumps({'公开版':EDITION,'页数':pages,'AI来源区块':11,'底本数量':len(records),'PDF':str(OUT/PDF_NAME),'AI合订本':str(OUT/AI_NAME),'中间目录':str(WORK)},ensure_ascii=False))
 
 if __name__=='__main__':
     main()

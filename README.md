@@ -2,9 +2,9 @@
 
 *A personal working constitution for AI-assisted mathematical research*
 
-**当前发行：公开版第一版修订 1.1（Public Edition 1.1） · 2026-10-28 · Zheng Kuang（匡正）**
+**当前发行：公开版第一版修订 1.3（Public Edition 1.3） · 2026-12-09 · Zheng Kuang（匡正）**
 
-2026-10-28 增补选刊执行层的编辑初筛检验；Journal Selection 规范正文 v0.2.1 与 DCGI、v5、压力测试冻结正文不变。原公开版第一版保留为历史文件。
+本版继承 2026-11-10 的离线公开版 1.2（Journal Selection Execution v0.2.3），并纳入 DCGI 2026-12-07 与 2026-12-09 的两次增补。其他规范不变。
 
 “Constitution”在这里指作者为自身数学研究实践建立的工作性宪章，限定判断与修订的职责、程序和权限，而不制定适用于所有研究者的普遍规范。AI 受这些程序约束，但不构成其权威的来源。
 
@@ -14,13 +14,13 @@
 
 | 需要 | 入口 |
 | --- | --- |
-| 阅读完整理由、各制度正文与配置 | [完整可读版 PDF](editions/The_kz_Constitution_Public_Edition_1_1_2026-10-28.pdf) |
-| 将相关规则用于 AI 协作 | [AI 执行合订本](editions/The_kz_Constitution_AI_Execution_Public_Edition_1_1_2026-10-28.md) |
-| 查看公开版范围、版本与来源关系 | [当前发行说明](RELEASE_1_1_2026-10-28.md) |
+| 阅读完整理由、各制度正文与配置 | [完整可读版 PDF](editions/The_kz_Constitution_Public_Edition_1_3_2026-12-09.pdf) |
+| 将相关规则用于 AI 协作 | [AI 执行合订本](editions/The_kz_Constitution_AI_Execution_Public_Edition_1_3_2026-12-09.md) |
+| 查看公开版范围、版本与来源关系 | [发行说明](RELEASE_1_3_2026-12-09.md) |
 | 查看本次整理做了什么 | [变更记录](CHANGELOG.md) |
 | 查看或维护各组件的来源文本 | [来源目录](sources/) |
 
-AI 执行文件将十个来源块放在同一文件中，便于查阅和携带。实际使用仍按任务选择相应规则，不要求每次加载全部制度和配置。
+AI 执行文件将十一个来源块放在同一文件中，便于查阅和携带。实际使用仍按任务选择相应规则，不要求每次加载全部制度和配置。
 
 ## 四项制度的分工
 
@@ -51,12 +51,12 @@ AI 执行文件将十个来源块放在同一文件中，便于查阅和携带�
 
 `sources/` 中的文件保存各组件的来源文本。两个完整理由档案分别是：
 
-- [DCGI 理由档案](sources/DCGI/DCGI_v0.3.tex)
+- [DCGI 原理由档案](sources/DCGI/DCGI_v0.3.tex)，[2026 年 12 月增补](sources/DCGI/DCGI_Amendments_2026-12-07_2026-12-09.md)，[DCGI v0.4 执行文本](sources/DCGI/DCGI_v0.4_execution.txt)
 - [数学论文 v5 审查方法](sources/v5/Mathematical_Paper_v5_Audit_Method.tex)
 
 理由档案说明规则的来路、作用和限度。实际执行以相应的执行文本为准；作者与项目规则以各自配置为准。原有的暂定条款和待闭合状态保留，本次公开整理不提升它们的资格。
 
-合订 PDF 和 AI 执行文件由来源文件生成。维护时应先修改相关来源，再重新构建，避免手工修改生成文件而造成版本分叉。`SOURCE_MAP.json` 记录来源与合订内容的对应关系，`AI_SOURCE_BLOCKS.json` 记录十个执行来源块，`SHA256SUMS.txt` 用于核对发行文件。
+合订 PDF 和 AI 执行文件由来源文件生成。维护时应先修改相关来源，再重新构建，避免手工修改生成文件而造成版本分叉。`SOURCE_MAP.json` 记录来源与合订内容的对应关系，`AI_SOURCE_BLOCKS.json` 记录十一个执行来源块，`SHA256SUMS.txt` 用于核对发行文件。
 
 ## 授权与引用
 
